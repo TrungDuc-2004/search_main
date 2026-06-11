@@ -1,0 +1,38 @@
+{
+  "name": "topic_bag_vector_index",
+  "type": "vectorSearch",
+  "definition": {
+    "fields": [
+      {
+        "type": "vector",
+        "path": "embedding",
+        "numDimensions": 768,
+        "similarity": "cosine"
+      },
+      {
+        "type": "filter",
+        "path": "is_deleted"
+      },
+      {
+        "type": "filter",
+        "path": "class_id"
+      },
+      {
+        "type": "filter",
+        "path": "subject_id"
+      },
+      {
+        "type": "filter",
+        "path": "topic_mongo_id"
+      },
+      {
+        "type": "filter",
+        "path": "subject_mongo_id"
+      },
+      {
+        "type": "filter",
+        "path": "class_mongo_id"
+      }
+    ]
+  }
+}
